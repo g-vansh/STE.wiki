@@ -1,3 +1,5 @@
+# R Code Example
+
 This is a basic example which shows you how to use the package in one
 scenario:
 
