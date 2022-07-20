@@ -1,3 +1,5 @@
+#Introduction
+
 Welcome to the STE wiki!
 
 The goal of STE is to allow a user to estimate and study the Strategic Treatment Effect of a strategic choice, as outlined by the paper: Guzman, Jorge, Treatment Effects in Strategic Management (September 1, 2021). Available at SSRN: https://ssrn.com/abstract=3915606 or http://dx.doi.org/10.2139/ssrn.3915606.
