@@ -4,7 +4,7 @@
 
 Please cite STE in publications as:
 ```
-  Guzman, J., & Gupta, V., (2022). STE: Estimate Strategic Treatment Effects. R
+  Gupta, V., & Guzman, J. (2022). STE: Estimate Strategic Treatment Effects. R
   Package Version 0.1.0. https://github.com/g-vansh/STE
 ```
 A BibTeX entry for LaTeX users is:
